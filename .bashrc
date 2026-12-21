@@ -58,6 +58,9 @@ alias gitCommitters='git shortlog -s -n -e'
 alias gitUser='git config user.name'
 alias gitEmail='git config user.email'
 alias gitHash256='git config --global init.defaultObjectFormat sha256'
+alias gitHash1='git config --global init.defaultObjectFormat sha1'
+alias gitHash256Current='git init --object-format=sha256'
+alias gitHash1Current='git init --object-format=sha1'
 
 # you should copy below two lines to file .bashrc_more, specify your info and uncomment
 # alias gitun='git config user.name "<Your Name>"'
